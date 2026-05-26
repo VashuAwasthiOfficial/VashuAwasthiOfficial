@@ -5,7 +5,7 @@ Deploying FlashTalks.
 
 - 💻 **Backend:** Java (Spring Boot)
 - 📱 **Frontend:** Dart (Flutter)
-- 🌐 **Website:** [vashuawasthiofficial.github.io](https://flashtalks.onrender.com)
+- 🌐 **Website:** [FlashTalks](https://flashtalks.onrender.com)
 - 👔 **Connect:** [LinkedIn](https://linkedin.com/in/VashuAwasthi)
 -  𝕏 **Connect:** [X](https://x.com/vashuawasthi_)
 
