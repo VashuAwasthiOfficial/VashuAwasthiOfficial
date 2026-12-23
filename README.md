@@ -7,7 +7,7 @@ Deploying FlashTalks.
 - 📱 **Frontend:** Dart (Flutter)
 - 🌐 **Website:** [flashtalks.onrender.com](https://flashtalks.onrender.com)
 - 👔 **Connect:** [LinkedIn](https://linkedin.com/in/VashuAwasthi)
--  𝕏 **Connect:** [X](https://x.com/vashuawasthi_)
+-  𝕏 **Connect:** [X](https://x.com/vasuzo)
 
 ---
 
